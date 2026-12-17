@@ -156,7 +156,7 @@ class EditorShell extends StatelessComponent {
       position: const .relative(),
     ),
     css('#editor-navigation-panel .editor-breadcrumbs').styles(
-      position: .absolute(top: 100.percent, left: 0.px, right: 16.px),
+      position: .absolute(top: 100.percent, left: 0.px, right: 0.px),
       zIndex: const ZIndex(1),
     ),
     css('#editor-navigation-panel:has(.editor-breadcrumbs) + .editor-stack .image-preview-container').styles(

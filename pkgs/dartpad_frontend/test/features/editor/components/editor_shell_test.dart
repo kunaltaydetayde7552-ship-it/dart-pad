@@ -624,7 +624,7 @@ void main() {
 
       expect(scrollerRect.top, tabBarRect.bottom);
       expect(breadcrumbsRect.top, tabBarRect.bottom);
-      expect(breadcrumbsRect.right, scrollerRect.right - 16);
+      expect(breadcrumbsRect.right, scrollerRect.right);
       expect(web.window.getComputedStyle(scroller).paddingTop, '24px');
     });
   });
